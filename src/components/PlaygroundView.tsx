@@ -92,10 +92,10 @@ export const PlaygroundView: React.FC<PlaygroundViewProps> = ({
 
       {/* Header */}
       <div className="text-center max-w-2xl mx-auto space-y-2">
-        <span className="px-3.5 py-1 bg-amber-100 text-amber-900 font-mono text-xs font-bold rounded-full border border-amber-300">
+        <span className="font-mono text-xs font-semibold text-amber-800 tracking-wide block">
           Tactile Physics &amp; Micro-Tools
         </span>
-        <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
+        <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight">
           The Design Technologist Lab
         </h1>
         <p className="font-hand text-lg text-slate-600">
@@ -403,7 +403,7 @@ export const PlaygroundView: React.FC<PlaygroundViewProps> = ({
                 Spring &amp; Inertia Lab
               </h2>
               <p className="text-xs text-slate-600 font-mono leading-relaxed">
-                Test the feel of dampening, elasticity, and micro-bounce used across Robin’s UI interactions.
+                Test the feel of dampening, elasticity, and micro-bounce used across Aldi’s UI interactions.
               </p>
 
               <div className="pt-2">
@@ -427,7 +427,7 @@ export const PlaygroundView: React.FC<PlaygroundViewProps> = ({
                 whileHover={{ scale: 1.1, rotate: 5 }}
                 whileTap={{ scale: 0.85, rotate: -5 }}
               >
-                R
+                A
               </motion.div>
             </div>
           </div>

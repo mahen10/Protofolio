@@ -46,7 +46,7 @@ export const ATSResumeModal: React.FC<ATSResumeModalProps> = ({ isOpen, onClose 
               </button>
               <button
                 onClick={onClose}
-                className="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center text-xs font-mono transition cursor-pointer"
+                className="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center text-xs font-mono transition cursor-pointer"
               >
                 ✕
               </button>
@@ -57,7 +57,7 @@ export const ATSResumeModal: React.FC<ATSResumeModalProps> = ({ isOpen, onClose 
           <div className="overflow-y-auto p-4 sm:p-6 space-y-6 text-slate-800 text-xs sm:text-sm print:p-0">
             {/* Header */}
             <div className="text-center border-b border-slate-200 pb-4 space-y-1">
-              <h1 className="text-2xl sm:text-3xl font-extrabold uppercase tracking-tight text-slate-950">
+              <h1 className="text-2xl sm:text-3xl font-bold uppercase tracking-tight text-slate-950">
                 {ALDI_INFO.name}
               </h1>
               <p className="font-bold text-slate-700 font-mono text-xs">
@@ -89,7 +89,7 @@ export const ATSResumeModal: React.FC<ATSResumeModalProps> = ({ isOpen, onClose 
                     Politeknik Negeri Bengkalis (Polbeng)
                   </h3>
                   <p className="text-xs text-slate-700">
-                    Sarjana Terapan Rekayasa Perangkat Lunak (D4 RPL) — <b>IPK 3.71 / 4.00 (Predikat Pujian / Cum Laude)</b>
+                    Sarjana Terapan Rekayasa Perangkat Lunak (D4 RPL) — <b>IPK 3.71 / 4.00 (Predikat Pujian / Cumlaude)</b>
                   </p>
                   <p className="text-[11px] text-slate-500 font-mono">
                     Skripsi: Analisis Sentimen Berbasis Aspek (ABSA) Review Game Steam Menggunakan Logistic Regression (Nilai A)
@@ -108,16 +108,16 @@ export const ATSResumeModal: React.FC<ATSResumeModalProps> = ({ isOpen, onClose 
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-1 font-mono">
                 <div>
-                  <span className="font-bold text-slate-900">Backend &amp; DB:</span> Node.js, Express, PostgreSQL, PostGIS, Laravel, Redis, WebSockets
+                  <span className="font-bold text-slate-900">Backend &amp; DB:</span> Laravel, PHP, Java, SQL, PostgreSQL, Git
                 </div>
                 <div>
-                  <span className="font-bold text-slate-900">WebGIS &amp; Spasial:</span> Leaflet.js, GeoJSON, GeoServer, QGIS, Spatial Queries
+                  <span className="font-bold text-slate-900">WebGIS &amp; Spasial:</span> Geographic Information System (GIS), QGIS, Leaflet
                 </div>
                 <div>
-                  <span className="font-bold text-slate-900">Data Science &amp; AI:</span> Python, Streamlit, Scikit-Learn, Pandas, NLP, TF-IDF
+                  <span className="font-bold text-slate-900">Data &amp; AI:</span> Python, Natural Language Processing (NLP), Data Analyst, Power BI, Microsoft Excel, Microsoft Word
                 </div>
                 <div>
-                  <span className="font-bold text-slate-900">Frontend &amp; Mobile:</span> React, Next.js, Flutter, React Native, TypeScript, Tailwind CSS
+                  <span className="font-bold text-slate-900">Frontend &amp; Mobile:</span> Flutter, React.js, Tailwind CSS, Bootstrap, Figma, Payment Gateway
                 </div>
               </div>
             </div>

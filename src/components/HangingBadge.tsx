@@ -88,7 +88,7 @@ export const HangingBadge: React.FC<HangingBadgeProps> = ({
       // Audio not supported or blocked
     }
 
-    setScanMessage('ID #28711-ALDI: IPK 3.71 Cum Laude • Polbeng RPL');
+    setScanMessage('ID #28711-ALDI: IPK 3.71 Cumlaude • Polbeng RPL');
     setTimeout(() => {
       setScanMessage(null);
     }, 3200);
@@ -303,7 +303,7 @@ export const HangingBadge: React.FC<HangingBadgeProps> = ({
                 }`}
               >
                 <div className="flex items-center justify-between border-b border-slate-700 pb-1.5">
-                  <span className="text-[9px] font-mono text-emerald-400 font-bold">CUM LAUDE 3.71</span>
+                  <span className="text-[9px] font-mono text-emerald-400 font-bold">CUMLAUDE 3.71</span>
                   <span className="text-[8px] font-mono text-slate-400">POLBENG RPL</span>
                 </div>
                 <div className="py-2 flex-1 flex flex-col justify-center space-y-1 text-left font-mono text-[9px]">

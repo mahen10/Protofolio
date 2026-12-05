@@ -136,10 +136,10 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
 
       {/* Hero Title */}
       <div className="text-center max-w-2xl mx-auto space-y-2">
-        <span className="px-3.5 py-1 bg-amber-100 text-amber-950 font-mono text-xs font-bold rounded-full border border-amber-300">
+        <span className="font-mono text-xs font-semibold text-amber-800 tracking-wide block">
           Uji Coba Sistem Langsung
         </span>
-        <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight font-sans">
+        <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight font-sans">
           Simulasi Interaktif Portofolio
         </h2>
         <p className="font-hand text-base text-slate-600">
@@ -151,38 +151,35 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
       <div className="flex justify-center gap-2 flex-wrap">
         <button
           onClick={() => setActiveTab('jaring')}
-          className={`px-4 py-2 rounded-xl text-xs font-mono font-bold tracking-wider uppercase transition cursor-pointer flex items-center gap-2 ${
+          className={`px-4 py-2 rounded-lg text-xs font-mono font-semibold tracking-wide transition cursor-pointer ${
             activeTab === 'jaring'
-              ? 'bg-slate-950 text-white shadow-md'
+              ? 'bg-slate-950 text-white shadow-sm'
               : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-300'
           }`}
         >
-          <span className="w-2 h-2 rounded-full bg-emerald-400" />
-          <span>Jaring ID (Manajemen Tambak)</span>
+          Jaring ID (Manajemen Tambak)
         </button>
 
         <button
           onClick={() => setActiveTab('geoportal')}
-          className={`px-4 py-2 rounded-xl text-xs font-mono font-bold tracking-wider uppercase transition cursor-pointer flex items-center gap-2 ${
+          className={`px-4 py-2 rounded-lg text-xs font-mono font-semibold tracking-wide transition cursor-pointer ${
             activeTab === 'geoportal'
-              ? 'bg-blue-600 text-white shadow-md'
+              ? 'bg-blue-700 text-white shadow-sm'
               : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-300'
           }`}
         >
-          <span className="w-2 h-2 rounded-full bg-blue-300" />
-          <span>Geoportal (Diskominfo Riau)</span>
+          Geoportal (Diskominfo Riau)
         </button>
 
         <button
           onClick={() => setActiveTab('absa')}
-          className={`px-4 py-2 rounded-xl text-xs font-mono font-bold tracking-wider uppercase transition cursor-pointer flex items-center gap-2 ${
+          className={`px-4 py-2 rounded-lg text-xs font-mono font-semibold tracking-wide transition cursor-pointer ${
             activeTab === 'absa'
-              ? 'bg-purple-700 text-white shadow-md'
+              ? 'bg-emerald-800 text-white shadow-sm'
               : 'bg-white hover:bg-slate-50 text-slate-700 border border-slate-300'
           }`}
         >
-          <span className="w-2 h-2 rounded-full bg-purple-300" />
-          <span>ABSA (Steam Game NLP)</span>
+          ABSA (Steam Game NLP)
         </button>
       </div>
 
@@ -426,7 +423,7 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
                 Multi-layer Vector Map • PostGIS Spatial Database • OGC Web Map Service
               </p>
             </div>
-            <span className="text-xs font-mono bg-emerald-100 text-emerald-900 font-bold px-3 py-1 rounded-full border border-emerald-300">
+            <span className="text-xs font-mono bg-emerald-100 text-emerald-900 font-semibold px-3 py-1 rounded-md border border-emerald-300">
               Nilai A (4.00)
             </span>
           </div>
@@ -442,9 +439,9 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
               <button
                 key={layer.id}
                 onClick={() => toggleLayer(layer.id)}
-                className={`px-3 py-1 rounded-full text-xs font-mono font-bold transition cursor-pointer ${
+                className={`px-3 py-1 rounded-lg text-xs font-mono font-semibold transition cursor-pointer ${
                   activeLayers.includes(layer.id)
-                    ? 'bg-blue-600 text-white shadow-xs'
+                    ? 'bg-blue-700 text-white shadow-xs'
                     : 'bg-white border border-slate-300 text-slate-600 hover:bg-slate-50'
                 }`}
               >
@@ -552,7 +549,7 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
 
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-4">
             <div>
-              <span className="text-[10px] font-mono font-bold text-purple-700 bg-purple-100 px-2 py-0.5 rounded uppercase">
+              <span className="text-[10px] font-mono font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded uppercase">
                 Skripsi Sarjana Terapan RPL (Nilai A)
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-sans mt-1">
@@ -566,7 +563,7 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
               href="https://absasentimen.streamlit.app"
               target="_blank"
               rel="noreferrer"
-              className="text-xs font-mono bg-purple-700 hover:bg-purple-800 text-white font-bold px-3 py-1.5 rounded-lg shadow-xs transition"
+              className="text-xs font-mono bg-slate-900 hover:bg-slate-800 text-white font-semibold px-3.5 py-2 rounded-lg shadow-xs transition"
             >
               Buka Live Streamlit ↗
             </a>
@@ -582,9 +579,9 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
                 <button
                   key={idx}
                   onClick={() => handleSelectSample(s)}
-                  className={`px-3 py-1.5 rounded text-xs font-mono transition cursor-pointer text-left ${
+                  className={`px-3 py-1.5 rounded-lg text-xs font-mono transition cursor-pointer text-left ${
                     customReview === s.text
-                      ? 'bg-purple-900 text-white font-bold'
+                      ? 'bg-slate-900 text-white font-semibold'
                       : 'bg-white border border-slate-300 text-slate-700 hover:bg-slate-100'
                   }`}
                 >
@@ -603,13 +600,13 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
               rows={3}
               value={customReview}
               onChange={(e) => setCustomReview(e.target.value)}
-              className="w-full p-3 bg-white rounded-lg border border-slate-300 font-sans text-xs focus:ring-2 focus:ring-purple-600 focus:outline-hidden"
+              className="w-full p-3 bg-white rounded-lg border border-slate-300 font-sans text-xs focus:ring-2 focus:ring-blue-600 focus:outline-hidden"
               placeholder="Tulis ulasan review game Steam di sini..."
             />
             <div className="flex justify-end">
               <button
                 onClick={handleAnalyzeReview}
-                className="px-4 py-2 bg-purple-700 hover:bg-purple-800 text-white rounded font-mono text-xs font-bold transition cursor-pointer shadow-xs"
+                className="px-4 py-2 bg-emerald-800 hover:bg-emerald-900 text-white rounded-lg font-mono text-xs font-semibold transition cursor-pointer shadow-xs"
               >
                 Jalankan Pipeline NLP &amp; Ekstraksi Aspek
               </button>
@@ -619,8 +616,8 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
           {/* Extraction Results */}
           <div className="p-5 bg-slate-900 text-white rounded-xl border border-slate-800 space-y-4">
             <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-              <span className="text-xs font-mono text-purple-300 font-bold">
-                HASIL PREDIKSI SENTIMEN PER ASPEK (LOGISTIC REGRESSION)
+              <span className="text-xs font-mono text-amber-300 font-semibold">
+                Hasil Prediksi Sentimen Per Aspek (Logistic Regression)
               </span>
               <span className="text-xs font-mono text-slate-400">
                 absasentimen.streamlit.app
@@ -650,7 +647,7 @@ export const InteractiveSimulations: React.FC<InteractiveSimulationsProps> = ({
 
             <div className="pt-2 text-[10px] font-mono text-slate-400 border-t border-slate-800 flex items-center justify-between">
               <span>Pipeline: Preprocessing → TF-IDF Vectorizer → Classifier</span>
-              <span className="text-purple-300">Akurasi Validasi Tinggi</span>
+              <span className="text-emerald-400">Akurasi Validasi Tinggi</span>
             </div>
           </div>
         </div>

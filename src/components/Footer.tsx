@@ -16,7 +16,7 @@ export const Footer: React.FC<FooterProps> = ({
     <footer className="pt-8 pb-12 border-t border-dashed border-slate-300 text-center font-mono text-xs text-slate-500 space-y-3">
       <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-slate-700">
-          © 2026 <b>{ALDI_INFO.name}</b> • D4 RPL Polbeng (IPK {ALDI_INFO.gpa} Cum Laude).
+          © 2026 <b>{ALDI_INFO.name}</b> • D4 RPL Polbeng (IPK {ALDI_INFO.gpa} Cumlaude).
         </p>
         <div className="flex items-center gap-4 flex-wrap justify-center">
           <button

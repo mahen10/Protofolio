@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { MapPin, Send, MailCheck, Check, Copy } from 'lucide-react';
+import { Send, MailCheck, Check, Copy } from 'lucide-react';
 import { ALDI_INFO } from '../data/portfolioData';
 
 interface ContactModalProps {
@@ -48,7 +48,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
           {/* Close Button */}
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 w-7 h-7 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-700 flex items-center justify-center text-xs font-mono transition cursor-pointer"
+            className="absolute top-4 right-4 w-7 h-7 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-700 flex items-center justify-center text-xs font-mono transition cursor-pointer"
           >
             ✕
           </button>
@@ -57,13 +57,13 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
             <div className="space-y-5">
               <div>
                 <span className="font-script text-2xl text-slate-600 font-bold block -mb-1">
-                  mari mulai percakapan!
+                  kirim pesan
                 </span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight font-sans">
+                <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight font-sans">
                   Terhubung &amp; Berkolaborasi
                 </h2>
                 <p className="text-xs text-slate-500 font-mono mt-1">
-                  Tertarik mendiskusikan peluang karir, pengembangan sistem baru, atau sekadar bertukar pikiran? Jangan ragu menyapa!
+                  Tertarik mendiskusikan peluang karir, pengembangan sistem baru, atau sekadar bertukar pikiran? Jangan ragu menghubungi.
                 </p>
               </div>
 
@@ -79,7 +79,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
                     {copied ? (
                       <>
                         <Check className="w-3 h-3 text-emerald-700" />
-                        <span>Tersalin!</span>
+                        <span>Tersalin</span>
                       </>
                     ) : (
                       <>
@@ -90,10 +90,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
                   </button>
                 </div>
                 <div className="text-[11px] text-slate-600 border-t border-amber-200/80 pt-1.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                  <span className="flex items-center gap-1">
-                    <MapPin className="w-3 h-3 text-slate-600" />
-                    <span>{ALDI_INFO.location}</span>
-                  </span>
+                  <span>{ALDI_INFO.location}</span>
                   <div className="flex items-center gap-2">
                     <a
                       href={ALDI_INFO.linkedin}
@@ -132,9 +129,9 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
                         key={cat}
                         type="button"
                         onClick={() => setCategory(cat)}
-                        className={`px-3 py-1 rounded-full text-xs font-mono transition cursor-pointer ${
+                        className={`px-3 py-1 rounded-lg text-xs font-mono transition cursor-pointer ${
                           category === cat
-                            ? 'bg-slate-950 text-white font-bold'
+                            ? 'bg-slate-950 text-white font-semibold'
                             : 'bg-white border border-slate-300 text-slate-700 hover:bg-slate-100'
                         }`}
                       >
@@ -203,7 +200,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
             <div className="text-center py-8 space-y-4 font-mono">
               <MailCheck className="w-12 h-12 text-emerald-600 mx-auto" />
               <h3 className="text-xl font-bold text-slate-900 font-sans">
-                Pesan Berhasil Terkirim!
+                Pesan Terkirim
               </h3>
               <p className="text-xs text-slate-600 max-w-xs mx-auto leading-relaxed">
                 Terima kasih, <b>{name}</b>. Pesan mengenai <i>{category}</i> telah diterima. Aldi akan merespons melalui email <b>{email}</b> sesegera mungkin.

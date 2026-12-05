@@ -1,14 +1,5 @@
 import React, { useState } from 'react';
-import {
-  Sparkles,
-  Award,
-  ShieldCheck,
-  GraduationCap,
-  Building2,
-  Languages,
-  ArrowRight,
-  FileText,
-} from 'lucide-react';
+import { ArrowRight, FileText } from 'lucide-react';
 import { CREDENTIALS } from '../data/portfolioData';
 import { Credential } from '../types';
 
@@ -30,13 +21,15 @@ export const CredentialsSection: React.FC<CredentialsSectionProps> = ({
     return c.category === filter;
   });
 
+  const countByCategory = (cat: string) => CREDENTIALS.filter((c) => c.category === cat).length;
+
   const filterTabs = [
-    { id: 'all', label: 'Semua Kredensial (7)', Icon: Sparkles },
-    { id: 'championship', label: 'Kejuaraan & Lomba (3)', Icon: Award },
-    { id: 'certification', label: 'Sertifikasi Teknis (1)', Icon: ShieldCheck },
-    { id: 'academic', label: 'Gelar Akademik (1)', Icon: GraduationCap },
-    { id: 'internship', label: 'Magang Diskominfo (1)', Icon: Building2 },
-    { id: 'language', label: 'Kemahiran Bahasa (1)', Icon: Languages },
+    { id: 'all', label: `Semua Kredensial (${CREDENTIALS.length})` },
+    { id: 'championship', label: `Kejuaraan & Lomba (${countByCategory('championship')})` },
+    { id: 'certification', label: `Sertifikasi Teknis (${countByCategory('certification')})` },
+    { id: 'academic', label: `Gelar Akademik (${countByCategory('academic')})` },
+    { id: 'internship', label: `Magang Diskominfo (${countByCategory('internship')})` },
+    { id: 'language', label: `Kemahiran Bahasa (${countByCategory('language')})` },
   ];
 
   return (
@@ -58,41 +51,40 @@ export const CredentialsSection: React.FC<CredentialsSectionProps> = ({
 
       {/* Hero Header */}
       <div className="text-center max-w-3xl mx-auto space-y-2">
-        <span className="px-3.5 py-1 bg-amber-100 text-amber-950 font-mono text-xs font-bold rounded-full border border-amber-300 inline-flex items-center gap-1.5">
-          <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+        <span className="font-mono text-xs font-semibold text-amber-800 tracking-wide block">
           Prestasi &amp; Gelar Resmi
         </span>
-        <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight font-sans">
+        <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight font-sans">
           Kredensial &amp; Penghargaan Terverifikasi
         </h2>
         <p className="font-hand text-base text-slate-600 leading-relaxed">
-          Dokumentasi otentik pencapaian kompetisi nasional/internasional, sertifikasi kompetensi Komdigi &amp; BSSN, hasil yudisium Sarjana Terapan (IPK 3.71 Cum Laude), serta sertifikat kerja praktik di instansi pemerintahan. Klik sertifikat untuk melihat SK dan detail otentik.
+          Dokumentasi otentik pencapaian kompetisi nasional/internasional, sertifikasi kompetensi BNSP &amp; Komdigi/BSSN, hasil yudisium Sarjana Terapan (IPK 3.71 Cumlaude), serta sertifikat kerja praktik di instansi pemerintahan. Klik sertifikat untuk melihat SK dan detail otentik.
         </p>
       </div>
 
       {/* 4 Summary Counters */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-        <div className="p-4 bg-white/90 rounded-xl border border-slate-300 shadow-xs text-center">
-          <span className="text-3xl font-extrabold font-mono text-slate-900">3.71</span>
-          <span className="block text-xs font-mono font-bold text-slate-700 uppercase mt-1">IPK Cum Laude</span>
+        <div className="p-4 bg-white/90 rounded-lg border border-slate-300 shadow-xs text-center">
+          <span className="text-3xl font-bold font-mono text-slate-900">3.71</span>
+          <span className="block text-xs font-mono font-semibold text-slate-700 mt-1">IPK Cumlaude</span>
           <span className="text-[10px] font-mono text-slate-500">D4 Rekayasa Perangkat Lunak</span>
         </div>
 
-        <div className="p-4 bg-white/90 rounded-xl border border-slate-300 shadow-xs text-center">
-          <span className="text-3xl font-extrabold font-mono text-amber-600">Juara 3</span>
-          <span className="block text-xs font-mono font-bold text-slate-700 uppercase mt-1">KMIPN VII Nasional</span>
+        <div className="p-4 bg-white/90 rounded-lg border border-slate-300 shadow-xs text-center">
+          <span className="text-3xl font-bold font-mono text-amber-700">Juara 3</span>
+          <span className="block text-xs font-mono font-semibold text-slate-700 mt-1">KMIPN VII Nasional</span>
           <span className="text-[10px] font-mono text-slate-500">Kategori Inovasi Produk</span>
         </div>
 
-        <div className="p-4 bg-white/90 rounded-xl border border-slate-300 shadow-xs text-center">
-          <span className="text-3xl font-extrabold font-mono text-blue-600">Bronze</span>
-          <span className="block text-xs font-mono font-bold text-slate-700 uppercase mt-1">InSpECt 2025</span>
+        <div className="p-4 bg-white/90 rounded-lg border border-slate-300 shadow-xs text-center">
+          <span className="text-3xl font-bold font-mono text-blue-700">Bronze</span>
+          <span className="block text-xs font-mono font-semibold text-slate-700 mt-1">InSpECt 2025</span>
           <span className="text-[10px] font-mono text-slate-500">Scientific Paper Team Int.</span>
         </div>
 
-        <div className="p-4 bg-white/90 rounded-xl border border-slate-300 shadow-xs text-center">
-          <span className="text-3xl font-extrabold font-mono text-emerald-600">558</span>
-          <span className="block text-xs font-mono font-bold text-slate-700 uppercase mt-1">Skor PEPT English</span>
+        <div className="p-4 bg-white/90 rounded-lg border border-slate-300 shadow-xs text-center">
+          <span className="text-3xl font-bold font-mono text-emerald-700">558</span>
+          <span className="block text-xs font-mono font-semibold text-slate-700 mt-1">Skor PEPT English</span>
           <span className="text-[10px] font-mono text-slate-500">UPA Bahasa Polbeng</span>
         </div>
       </div>
@@ -100,20 +92,18 @@ export const CredentialsSection: React.FC<CredentialsSectionProps> = ({
       {/* Filter Tabs */}
       <div className="flex justify-center gap-2 flex-wrap">
         {filterTabs.map((tab) => {
-          const Icon = tab.Icon;
           const isActive = filter === tab.id;
           return (
             <button
               key={tab.id}
               onClick={() => setFilter(tab.id as typeof filter)}
-              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold tracking-wider uppercase transition cursor-pointer ${
+              className={`px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold tracking-wide transition cursor-pointer ${
                 isActive
                   ? 'bg-slate-900 text-white shadow-xs'
                   : 'bg-white border border-slate-300 text-slate-700 hover:bg-slate-50'
               }`}
             >
-              <Icon className="w-3.5 h-3.5 opacity-80" />
-              <span>{tab.label}</span>
+              {tab.label}
             </button>
           );
         })}
@@ -125,7 +115,7 @@ export const CredentialsSection: React.FC<CredentialsSectionProps> = ({
           <div
             key={cred.id}
             onClick={() => onSelectCredential(cred)}
-            className="p-5 bg-white rounded-2xl border-2 border-slate-300 shadow-sm relative space-y-3 flex flex-col justify-between hover:shadow-lg hover:border-slate-800 transition cursor-pointer group"
+            className="p-5 bg-white rounded-xl border-2 border-slate-300 shadow-sm relative space-y-3 flex flex-col justify-between hover:shadow-lg hover:border-slate-800 transition cursor-pointer group"
           >
             <div className="washi-tape-yellow absolute -top-2 left-8 w-16 h-4 rotate-[-3deg]" />
 
@@ -190,7 +180,7 @@ export const CredentialsSection: React.FC<CredentialsSectionProps> = ({
         </div>
         <button
           onClick={onOpenCV}
-          className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#fde047] hover:bg-yellow-400 text-slate-950 font-bold text-xs uppercase font-mono tracking-wider rounded-xl transition cursor-pointer whitespace-nowrap shadow-xs active:scale-95"
+          className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#fde047] hover:bg-yellow-400 text-slate-950 font-semibold text-xs font-mono tracking-wide rounded-lg transition cursor-pointer whitespace-nowrap shadow-xs active:scale-95"
         >
           <FileText className="w-4 h-4 text-slate-950" />
           <span>Buka CV / Resume ATS</span>

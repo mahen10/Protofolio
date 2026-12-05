@@ -1,6 +1,6 @@
 import { Project, Credential, TechCategory } from '../types';
 
-export const ALDI_PHOTO = '/assets/aistudio/PAS_FOTO_aeb5fca0.jpeg';
+export const ALDI_PHOTO = '/assets/aistudio/image_a82d0a5c.png';
 
 export const ALDI_INFO = {
   name: 'M. Aldi Mahendra',
@@ -9,7 +9,7 @@ export const ALDI_INFO = {
   degree: 'Sarjana Terapan Rekayasa Perangkat Lunak (D4 RPL)',
   institution: 'Politeknik Negeri Bengkalis (Polbeng)',
   gpa: '3.71',
-  predicate: 'Pujian (Cum Laude)',
+  predicate: 'Pujian (Cumlaude)',
   location: 'Bantan Tengah, Kec. Bantan, Kab. Bengkalis, Riau, Indonesia (28711)',
   coordinates: "1°28'N 102°17'E",
   email: 'mahendraaldy98@gmail.com',
@@ -21,7 +21,7 @@ export const ALDI_INFO = {
   peptScore: 558,
   peptDetails: 'Listening (315), Grammar (144), Reading (99)',
   summary:
-    'Lulusan Sarjana Terapan RPL (IPK 3.71 Cum Laude) asal Bantan Tengah, Pulau Bengkalis (Riau). Berpengalaman membangun solusi teknologi: dari manajemen tambak udang (Jaring ID - Juara 3 KMIPN), marketplace tenun (Tenunify), SaaS antrean resto (UnQueue), WebGIS Diskominfo Riau (Geoportal), hingga NLP sentimen game Steam (ABSA).',
+    'Lulusan Sarjana Terapan RPL (IPK 3.71 Cumlaude) asal Bantan Tengah, Pulau Bengkalis (Riau). Berpengalaman membangun solusi teknologi: dari manajemen tambak udang (Jaring ID - Juara 3 KMIPN), marketplace tenun (Tenunify), SaaS antrean resto (UnQueue), WebGIS Diskominfo Riau (Geoportal), hingga NLP sentimen game Steam (ABSA).',
   story:
     'Lulusan Sarjana Terapan Rekayasa Perangkat Lunak (Politeknik Negeri Bengkalis, IPK 3.71 - Predikat Pujian) dengan ketertarikan pada backend development, WebGIS (GeoServer & PostGIS), serta data analysis & machine learning. Terbiasa menggunakan Python, SQL, Laravel, dan tooling pendukung untuk merancang sistem fungsional, mengelola data spasial, dan memecahkan kebutuhan operasional konkret. Memiliki pengalaman nyata pada pengembangan Geoportal WebGIS resmi Diskominfo Provinsi Riau, digitalisasi budidaya tambak udang (Jaring ID - Juara 3 KMIPN Nasional), serta skripsi analisis sentimen ulasan game Steam (ABSA) menggunakan Logistic Regression.',
 };
@@ -29,7 +29,7 @@ export const ALDI_INFO = {
 export const PROJECTS: Project[] = [
   {
     id: 'jaring-id',
-    tabLabel: '✦ PROYEK 01',
+    tabLabel: 'PROYEK 01',
     badgeCategory: 'Manajemen Budidaya & Finansial',
     badgeAward: 'KMIPN VII Finalist & Juara 3',
     title: 'Jaring ID',
@@ -79,7 +79,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'tenunify',
-    tabLabel: '✦ PROYEK 02',
+    tabLabel: 'PROYEK 02',
     badgeCategory: 'Mobile Commerce & Fintech',
     badgeAward: 'Mobile Marketplace & UMKM',
     title: 'Tenunify',
@@ -129,7 +129,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'unqueue',
-    tabLabel: '✦ PROYEK 03',
+    tabLabel: 'PROYEK 03',
     badgeCategory: 'Web SaaS & POS',
     badgeAward: 'Smart Restaurant SaaS',
     title: 'UnQueue',
@@ -178,7 +178,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'geoportal',
-    tabLabel: '✦ PROYEK 04',
+    tabLabel: 'PROYEK 04',
     badgeCategory: 'WebGIS & Data Spasial Pemerintah',
     badgeAward: 'Diskominfo Riau WebGIS',
     title: 'Geoportal',
@@ -227,7 +227,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'absa',
-    tabLabel: '✦ PROYEK 05',
+    tabLabel: 'PROYEK 05',
     badgeCategory: 'AI & Analisis Review Game Steam',
     badgeAward: 'Steam Game Review NLP',
     title: 'ABSA',
@@ -336,6 +336,34 @@ export const CREDENTIALS: Credential[] = [
     statusDokumen: 'Official ICIF Certificate No: 066/1/PL31.05/II/2025',
   },
   {
+    id: 'bnsp-mobile-pratama',
+    category: 'certification',
+    title: 'Sertifikat Kompetensi BNSP — Pemrogram Mobile Pratama',
+    subtitle: 'Bidang Software Development (Pengembangan Perangkat Lunak) • Berlaku 3 Tahun',
+    rankBadge: 'Sertifikasi BNSP',
+    issuer: 'Badan Nasional Sertifikasi Profesi (BNSP) — LSP Teknologi Digital',
+    date: 'October 20, 2025 (Yogyakarta)',
+    description:
+      'Dinyatakan kompeten oleh Badan Nasional Sertifikasi Profesi (BNSP) melalui LSP Teknologi Digital pada bidang Software Development dengan kualifikasi Pemrogram Mobile Pratama (berlaku 3 tahun), mencakup 7 unit kompetensi resmi.',
+    tags: [
+      'J.612000.001.01: Platform OS & Bahasa Pemrograman',
+      'J.612000.003.01: Database & Data Persistence Mobile',
+      'J.612000.006.01: Mobile LBS, GPS & Navigation',
+      'J.612000.007.01: Merancang Mobile Interface',
+      'J.612000.008.01: Dasar-dasar Mobile Security',
+      'J.612000.022.01: Mobile Sensor & Computing',
+      'J.612000.025.01: Mobile Seluler Network',
+    ],
+    credentialNumber: 'No. 62019 2514 3 0156481 2025 | Reg. TIK 1565 41170 2025',
+    verifiedLabel: 'BNSP Certificate No. 62019 2514 3 0156481 2025 (Reg. TIK 1565 41170 2025)',
+    recipient: 'M Aldi Mahendra',
+    signatory: 'Ir. Gunawan Ramli, M.Kom (Direktur) & Roy Buana (Manajer Sertifikasi)',
+    overview:
+      'Dinyatakan kompeten oleh Badan Nasional Sertifikasi Profesi (BNSP) melalui Lembaga Sertifikasi Profesi Teknologi Digital di Yogyakarta pada bidang Software Development dengan kualifikasi Pemrogram Mobile Pratama (berlaku 3 tahun sejak 20 Oktober 2025), mencakup 7 unit kompetensi mulai dari perancangan antarmuka, navigasi GPS/LBS, keamanan mobile, hingga persistensi data.',
+    statusDokumen: 'Sertifikat Kompetensi BNSP Resmi • Berlaku hingga Oktober 2028',
+    pdfUrl: '/assets/aistudio/Sertifikat_a7ed6aed.pdf',
+  },
+  {
     id: 'komdigi-vsga',
     category: 'certification',
     title: 'Vocational School Graduate Academy (VSGA) — Junior Network Administrator',
@@ -377,19 +405,19 @@ export const CREDENTIALS: Credential[] = [
     id: 'yudisium-d4-rpl',
     category: 'academic',
     title: 'Yudisium Kelulusan D4 Rekayasa Perangkat Lunak — Polbeng',
-    subtitle: 'Sarjana Terapan RPL — IPK 3.71 (Predikat Pujian / Cum Laude)',
-    rankBadge: 'Sarjana Terapan (Cum Laude)',
+    subtitle: 'Sarjana Terapan RPL — IPK 3.71 (Predikat Pujian / Cumlaude)',
+    rankBadge: 'Sarjana Terapan (Cumlaude)',
     issuer: 'Ministry of Higher Education, Science, and Technology — Politeknik Negeri Bengkalis',
     date: 'August 28, 2026',
     description:
-      'Formally graduated with Bachelor of Applied Computer Science in Software Engineering (D4 RPL) achieving a Cumulative GPA of 3.71 with Cum Laude distinction (Pujian).',
-    tags: ['Software Engineering (D4)', '145 Academic Credits', 'Capstone Thesis ABSA (Grade A)', 'Cum Laude Distinction'],
+      'Formally graduated with Bachelor of Applied Computer Science in Software Engineering (D4 RPL) achieving a Cumulative GPA of 3.71 with Cumlaude distinction (Pujian).',
+    tags: ['Software Engineering (D4)', '145 Academic Credits', 'Capstone Thesis ABSA (Grade A)', 'Cumlaude Distinction'],
     credentialNumber: 'Nomor : 073/PL31.12.01/AK/2026',
     verifiedLabel: 'Official Polbeng Graduation Decree No: 073/PL31.12.01/AK/2026',
     recipient: 'M. Aldi Mahendra (NIM: 6304221465)',
     signatory: 'Ir. Romadhoni, S.T., M.T (Wakil Direktur I Politeknik Negeri Bengkalis)',
     overview:
-      'Formally graduated with Bachelor of Applied Computer Science in Software Engineering (D4 RPL) achieving a Cumulative GPA of 3.71 with Cum Laude distinction (Pujian).',
+      'Formally graduated with Bachelor of Applied Computer Science in Software Engineering (D4 RPL) achieving a Cumulative GPA of 3.71 with Cumlaude distinction (Pujian).',
     statusDokumen: 'Official Polbeng Graduation Decree No: 073/PL31.12.01/AK/2026',
   },
   {
@@ -415,52 +443,54 @@ export const CREDENTIALS: Credential[] = [
 
 export const TECH_CATEGORIES: TechCategory[] = [
   {
-    title: 'Frontend & UI Engineering',
+    title: 'Frontend & UI/UX Design',
     icon: 'code',
     items: [
-      { name: 'React / Next.js', level: 'Mahir', status: 'Aktif Digunakan', description: 'Komponen modular, SSR/CSR, Hooks performan' },
-      { name: 'TypeScript', level: 'Mahir', status: 'Aktif Digunakan', description: 'Strict typing, reliable component props' },
-      { name: 'Tailwind CSS', level: 'Mahir', status: 'Aktif Digunakan', description: 'Desain responsif, fluid typography & utility layout' },
-      { name: 'Motion / CSS Animation', level: 'Bisa Digunakan', status: 'Aktif Digunakan', description: 'Micro-interactions & state transitions' },
+      { name: 'React.js', description: 'Pengembangan antarmuka web interaktif berbasis komponen modular.' },
+      { name: 'Tailwind CSS', description: 'Styling utility-first yang responsif, rapi, dan konsisten.' },
+      { name: 'Bootstrap', description: 'Framework CSS komponen cepat untuk layout web dan dashboard admin.' },
+      { name: 'Figma', description: 'Wireframing, perancangan user flow, dan prototipe antarmuka UI/UX.' },
     ],
   },
   {
-    title: 'Backend & Database Systems',
+    title: 'Backend, Bahasa & Database',
     icon: 'database',
     items: [
-      { name: 'Node.js & Express', level: 'Bisa Digunakan', status: 'Proyek & KP', description: 'RESTful API dasar, routing & middleware controller' },
-      { name: 'PostgreSQL & PostGIS', level: 'Bisa Digunakan', status: 'Proyek & KP', description: 'Relational query standar & integrasi data spasial' },
-      { name: 'WebSockets & Real-Time Sync', level: 'Bisa Digunakan', status: 'Proyek & KP', description: 'Sinkronisasi antrean & socket live events' },
-      { name: 'Firebase & SQLite', level: 'Bisa Digunakan', status: 'Proyek & KP', description: 'Local persistence & offline mobile cache' },
+      { name: 'Laravel', description: 'Pengembangan aplikasi web MVC, routing, autentikasi, dan manajemen data.' },
+      { name: 'PHP', description: 'Pemrograman server-side untuk sistem informasi web dan API.' },
+      { name: 'Java', description: 'Pemrograman berorientasi objek untuk logika aplikasi dan fundamental RPL.' },
+      { name: 'SQL', description: 'Perancangan kueri relasional, agregasi data, dan manipulasi basis data.' },
+      { name: 'PostgreSQL', description: 'Basis data relasional dan penyimpanan data terstruktur serta spasial.' },
     ],
   },
   {
-    title: 'Mobile & App Development',
+    title: 'Mobile & Integrasi Sistem',
     icon: 'smartphone',
     items: [
-      { name: 'Flutter / React Native', level: 'Mahir', status: 'Aktif Digunakan', description: 'Cross-platform mobile apps untuk proyek lomba & UMKM' },
-      { name: 'State Management & Local Cache', level: 'Mahir', status: 'Aktif Digunakan', description: 'State handling, SQLite cache, dan offline sync' },
-      { name: 'Payment Gateway Integration', level: 'Bisa Digunakan', status: 'Proyek & KP', description: 'Integrasi Midtrans QRIS & escrow flow' },
+      { name: 'Flutter', description: 'Pengembangan aplikasi mobile lintas platform untuk produk dan kompetisi.' },
+      { name: 'Payment Gateway', description: 'Integrasi alur pembayaran digital (QRIS, Virtual Account, & Escrow).' },
+      { name: 'Git', description: 'Version control, branching, kolaborasi repositori kode, dan rilis.' },
     ],
   },
   {
-    title: 'Geospatial & Tooling',
+    title: 'Geospatial Information System (GIS)',
     icon: 'map',
     items: [
-      { name: 'Leaflet.js & WebGIS', level: 'Mahir', status: 'Proyek & KP', description: 'Interactive vector rendering & polygon spatial tools' },
-      { name: 'GeoJSON & QGIS', level: 'Bisa Digunakan', status: 'Proyek & KP', description: 'Spatial data cleaning, format conversion & layers' },
-      { name: 'Git & GitHub Workflow', level: 'Mahir', status: 'Aktif Digunakan', description: 'Branching, PRs, version control & documentation' },
-      { name: 'Figma UI/UX Prototyping', level: 'Bisa Digunakan', status: 'Aktif Digunakan', description: 'User flows, wireframing & component layouts' },
+      { name: 'Geographic Information System (GIS)', description: 'Pengelolaan, pemetaan, dan integrasi informasi geografis wilayah.' },
+      { name: 'QGIS', description: 'Pengolahan layer spasial, pembersihan data peta, dan konversi format.' },
+      { name: 'Leaflet', description: 'Visualisasi peta interaktif berbasis web dengan marker dan polygon wilayah.' },
     ],
   },
   {
-    title: 'AI, Machine Learning & Python',
+    title: 'Data Analytics, NLP & Produktivitas',
     icon: 'cpu',
     items: [
-      { name: 'Python', level: 'Mahir', status: 'Riset Skripsi', description: 'Data structures, NLP pipelines, text processing' },
-      { name: 'Streamlit Cloud', level: 'Mahir', status: 'Riset Skripsi', description: 'Deployment live dashboard data app interaktif' },
-      { name: 'NLP & Text Analytics', level: 'Mahir', status: 'Riset Skripsi', description: 'Steam review ABSA, aspect extraction & sentiment analysis' },
-      { name: 'Scikit-Learn & Pandas', level: 'Mahir', status: 'Riset Skripsi', description: 'Logistic Regression modeling, evaluation & tabular processing' },
+      { name: 'Python', description: 'Pemrosesan data, skrip otomatisasi, analisis, dan pipeline NLP.' },
+      { name: 'Natural Language Processing (NLP)', description: 'Ekstraksi aspek dan analisis sentimen teks (studi kasus ABSA Steam).' },
+      { name: 'Data Analyst', description: 'Pengolahan, pembersihan, analisis tren, dan penyajian insight data.' },
+      { name: 'Power BI', description: 'Pembuatan dashboard visualisasi metrik dan pelaporan data interaktif.' },
+      { name: 'Microsoft Excel', description: 'Pengolahan data tabular, formula analitik, dan rekapitulasi dataset.' },
+      { name: 'Microsoft Word', description: 'Penyusunan dokumentasi teknis perangkat lunak, laporan, dan karya tulis.' },
     ],
   },
 ];

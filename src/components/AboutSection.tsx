@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Database, MapPin, Cpu, Smartphone, ArrowRight, X } from 'lucide-react';
+import { ArrowRight, X } from 'lucide-react';
 import { ALDI_INFO } from '../data/portfolioData';
 import { CoastalWaveOrnament } from './Ornaments';
 
@@ -14,7 +14,6 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
 }) => {
   const [selectedSkill, setSelectedSkill] = useState<{
     name: string;
-    Icon: React.ComponentType<{ className?: string }>;
     desc: string;
     stack: string;
   } | null>(null);
@@ -22,39 +21,35 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
   const skills = [
     {
       name: 'Backend & Database Systems',
-      Icon: Database,
       badgeBg: 'bg-amber-400',
       badgeText: 'text-amber-950',
       borderColor: 'border-amber-500',
-      desc: 'Perancangan RESTful API performa tinggi, pemodelan relasional PostgreSQL & PostGIS, caching Redis, dan arsitektur modular.',
-      stack: 'Node.js, Express, PostgreSQL, PostGIS, Laravel, Redis',
+      desc: 'Pengembangan aplikasi web MVC dengan Laravel & PHP, pemrograman berorientasi objek Java, serta perancangan basis data SQL & PostgreSQL.',
+      stack: 'Laravel, PHP, Java, SQL, PostgreSQL, Git',
     },
     {
       name: 'WebGIS & Data Spasial',
-      Icon: MapPin,
       badgeBg: 'bg-emerald-500',
       badgeText: 'text-white',
       borderColor: 'border-emerald-600',
-      desc: 'Implementasi Geoportal pemetaan multi-layer 12 kab/kota Provinsi Riau, visualisasi GeoJSON, dan integrasi GeoServer OGC WMS/WFS.',
-      stack: 'Leaflet.js, GeoJSON, PostGIS, GeoServer, QGIS',
+      desc: 'Implementasi Geoportal pemetaan multi-layer 12 kab/kota Provinsi Riau, pengolahan layer peta dengan QGIS, dan visualisasi peta web interaktif.',
+      stack: 'Geographic Information System (GIS), QGIS, Leaflet, PostgreSQL',
     },
     {
-      name: 'Data Science & NLP',
-      Icon: Cpu,
+      name: 'Data Analyst, BI & NLP',
       badgeBg: 'bg-rose-500',
       badgeText: 'text-white',
       borderColor: 'border-rose-600',
-      desc: 'Analisis sentimen berbasis aspek (ABSA) ulasan game Steam buatan developer lokal dengan pipeline Scikit-Learn dan deployment Streamlit Cloud.',
-      stack: 'Python, Streamlit Cloud, Scikit-Learn, Pandas, TF-IDF',
+      desc: 'Analisis data, dashboard interaktif Power BI & Microsoft Excel, hingga skripsi Natural Language Processing (NLP) ulasan game Steam.',
+      stack: 'Python, Natural Language Processing (NLP), Data Analyst, Power BI, Microsoft Excel, Microsoft Word',
     },
     {
-      name: 'Frontend & Mobile App',
-      Icon: Smartphone,
+      name: 'Frontend, UI/UX & Mobile App',
       badgeBg: 'bg-blue-600',
       badgeText: 'text-white',
       borderColor: 'border-blue-700',
-      desc: 'Aplikasi mobile e-commerce (Tenunify) dan sistem operasional tambak (Jaring ID) dengan integrasi Midtrans dan antarmuka ramah lapangan.',
-      stack: 'React, Next.js, Flutter, React Native, Tailwind CSS, TypeScript',
+      desc: 'Aplikasi mobile lintas platform dengan Flutter (bersertifikat BNSP Pemrogram Mobile Pratama), React.js, Tailwind CSS, Bootstrap, Figma, serta Payment Gateway.',
+      stack: 'Flutter, React.js, Tailwind CSS, Bootstrap, Figma, Payment Gateway',
     },
   ];
 
@@ -63,24 +58,24 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
       {/* Section Annotation */}
       <div className="flex items-center gap-3 mb-6">
         <span className="font-script text-xl sm:text-2xl font-bold text-slate-700">
-          tentang aldi!
+          tentang aldi
         </span>
         <div className="flex-1 border-b border-dashed border-slate-300" />
         {onLearnMoreAbout && (
           <button
             onClick={onLearnMoreAbout}
-            className="text-xs font-mono text-blue-600 hover:text-blue-800 underline flex items-center gap-1 cursor-pointer font-bold"
+            className="text-xs font-mono text-blue-700 hover:text-blue-900 underline flex items-center gap-1 cursor-pointer font-semibold"
           >
-            <span>Kisah &amp; Filosofi Rekayasa Lengkap</span>
+            <span>Kisah &amp; Filosofi Rekayasa</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </button>
         )}
       </div>
 
-      {/* "Mengenal Lebih Dekat" boxed badge header */}
-      <div className="flex justify-center mb-8">
-        <div className="px-5 py-1.5 border-2 border-slate-800 bg-white font-mono text-xs sm:text-sm font-bold text-slate-800 tracking-wide rounded-sm shadow-xs uppercase">
-          [ Mengenal Lebih Dekat ]
+      {/* Section Box Header */}
+      <div className="flex justify-center mb-6">
+        <div className="px-4 py-1 border border-slate-800 bg-white font-mono text-xs font-semibold text-slate-800 rounded-sm shadow-xs">
+          Mengenal Lebih Dekat
         </div>
       </div>
 
@@ -137,23 +132,19 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
             Lulusan Sarjana Terapan Rekayasa Perangkat Lunak (Politeknik Negeri Bengkalis, IPK 3.71 - Predikat Pujian) dengan spesialisasi backend development, WebGIS (GeoServer &amp; PostGIS), serta data analysis &amp; machine learning. Berpengalaman membangun Geoportal WebGIS resmi Diskominfo Provinsi Riau, digitalisasi tambak udang Jaring ID (Juara 3 KMIPN Nasional), hingga skripsi ABSA ulasan Steam dengan Logistic Regression.
           </p>
 
-          {/* Tactile Skill Pill Tags */}
+          {/* Tactile Skill Tags */}
           <div className="mt-6 flex flex-wrap justify-center gap-2 max-w-md mx-auto">
-            {skills.map((skill) => {
-              const Icon = skill.Icon;
-              return (
-                <button
-                  key={skill.name}
-                  onClick={() =>
-                    setSelectedSkill(selectedSkill?.name === skill.name ? null : skill)
-                  }
-                  className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 ${skill.badgeBg} ${skill.badgeText} font-bold text-xs rounded-xl shadow-xs border ${skill.borderColor} hover:scale-105 active:scale-95 transition-transform cursor-pointer`}
-                >
-                  <Icon className="w-3.5 h-3.5 opacity-90" />
-                  <span>{skill.name}</span>
-                </button>
-              );
-            })}
+            {skills.map((skill) => (
+              <button
+                key={skill.name}
+                onClick={() =>
+                  setSelectedSkill(selectedSkill?.name === skill.name ? null : skill)
+                }
+                className={`px-3.5 py-1.5 ${skill.badgeBg} ${skill.badgeText} font-semibold text-xs rounded-lg shadow-xs border ${skill.borderColor} hover:opacity-95 active:scale-95 transition cursor-pointer`}
+              >
+                {skill.name}
+              </button>
+            ))}
           </div>
 
           {/* Skill Detail Sheet Popup */}
@@ -167,9 +158,8 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
               >
                 <div className="washi-tape-pink absolute -top-2.5 left-6 w-14 h-4 rotate-[-4deg]" />
                 <div className="flex items-center justify-between pb-1 border-b border-slate-100">
-                  <span className="font-bold text-xs text-slate-800 flex items-center gap-1.5">
-                    <selectedSkill.Icon className="w-3.5 h-3.5 text-slate-700" />
-                    <span>{selectedSkill.name}</span>
+                  <span className="font-bold text-xs text-slate-800">
+                    {selectedSkill.name}
                   </span>
                   <button
                     onClick={() => setSelectedSkill(null)}
@@ -192,7 +182,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
           <motion.div
             whileHover={{ rotate: 0, scale: 1.05, y: -4 }}
             className="relative bg-white p-3 pb-6 rounded shadow-polaroid max-w-[220px] w-full border border-slate-200 cursor-pointer select-none transform rotate-3"
-            title="D4 RPL Polbeng — IPK 3.71 Cum Laude"
+            title="D4 RPL Polbeng — IPK 3.71 Cumlaude"
           >
             {/* Washi tape at top corners */}
             <div className="washi-tape-yellow absolute -top-3 -left-3 w-14 h-5 rotate-[-20deg] z-10" />
@@ -206,7 +196,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
               />
               <div className="absolute bottom-0 inset-x-0 bg-slate-950/85 backdrop-blur-xs py-1 px-2 text-center">
                 <span className="text-[10px] font-mono text-amber-300 font-bold block">
-                  IPK 3.71 CUM LAUDE
+                  IPK 3.71 CUMLAUDE
                 </span>
                 <span className="text-[8px] font-mono text-slate-300 block">
                   D4 RPL Polbeng 2026
@@ -223,33 +213,33 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
 
       {/* 3 Engineering Principles */}
       <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div className="p-4 bg-white/80 rounded-xl border border-slate-300 shadow-xs relative">
-          <span className="text-2xl font-pixel text-slate-900 block mb-1">01</span>
-          <h4 className="font-bold text-xs uppercase font-mono text-slate-900 mb-1">
-            Arsitektur Scalable &amp; Efisien
+        <div className="p-5 bg-white/85 rounded-lg border border-slate-300 shadow-xs">
+          <span className="text-xl font-pixel text-slate-800 block mb-1.5">01</span>
+          <h4 className="font-semibold text-xs font-mono text-slate-900 mb-1">
+            Arsitektur Terukur &amp; Efisien
           </h4>
           <p className="text-xs text-slate-600 leading-relaxed">
-            Memilih stack yang tepat (Node.js, PostgreSQL/PostGIS, Redis, WebSockets) untuk performa tinggi tanpa over-engineering.
+            Memilih stack yang tepat (Laravel, PHP, SQL, PostgreSQL, React.js) untuk keandalan sistem tanpa kerumitan berlebih.
           </p>
         </div>
 
-        <div className="p-4 bg-white/80 rounded-xl border border-slate-300 shadow-xs relative">
-          <span className="text-2xl font-pixel text-slate-900 block mb-1">02</span>
-          <h4 className="font-bold text-xs uppercase font-mono text-slate-900 mb-1">
-            Pengalaman Pengguna Responsif
+        <div className="p-5 bg-white/85 rounded-lg border border-slate-300 shadow-xs">
+          <span className="text-xl font-pixel text-slate-800 block mb-1.5">02</span>
+          <h4 className="font-semibold text-xs font-mono text-slate-900 mb-1">
+            Antarmuka Responsif
           </h4>
           <p className="text-xs text-slate-600 leading-relaxed">
-            Merancang antarmuka yang cepat dan ramah sentuhan, baik pada layar smartphone petambak di lapangan maupun dashboard analitik desktop.
+            Merancang antarmuka yang cepat dan nyaman digunakan, baik pada layar ponsel di lapangan maupun dashboard desktop.
           </p>
         </div>
 
-        <div className="p-4 bg-white/80 rounded-xl border border-slate-300 shadow-xs relative">
-          <span className="text-2xl font-pixel text-slate-900 block mb-1">03</span>
-          <h4 className="font-bold text-xs uppercase font-mono text-slate-900 mb-1">
-            Berorientasi Solusi Nyata
+        <div className="p-5 bg-white/85 rounded-lg border border-slate-300 shadow-xs">
+          <span className="text-xl font-pixel text-slate-800 block mb-1.5">03</span>
+          <h4 className="font-semibold text-xs font-mono text-slate-900 mb-1">
+            Berorientasi Masalah Nyata
           </h4>
           <p className="text-xs text-slate-600 leading-relaxed">
-            Setiap baris kode berakar pada pemecahan masalah konkret, memotong inefisiensi, dan memberikan nilai tambah terukur bagi pengguna.
+            Setiap fitur berangkat dari kebutuhan pengguna di lapangan untuk memangkas hambatan kerja dan memberi dampak terukur
           </p>
         </div>
       </div>

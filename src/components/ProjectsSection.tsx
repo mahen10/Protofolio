@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { SlidersHorizontal, ExternalLink, ArrowRight } from 'lucide-react';
+import { ExternalLink, ArrowRight } from 'lucide-react';
 import { Project } from '../types';
 import { PROJECTS } from '../data/portfolioData';
 
@@ -23,21 +23,20 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
       <div className="flex items-center justify-between gap-3 mb-6">
         <div className="flex items-center gap-3">
           <span className="font-script text-xl sm:text-2xl font-bold text-slate-700">
-            karya &amp; portofolio!
+            karya &amp; portofolio
           </span>
           <div className="w-16 sm:w-28 border-b border-dashed border-slate-300" />
         </div>
         <button
           onClick={onExploreSimulations}
-          className="text-xs font-mono text-emerald-700 hover:text-emerald-900 font-bold underline flex items-center gap-1.5 cursor-pointer"
+          className="text-xs font-mono text-emerald-700 hover:text-emerald-900 font-bold underline cursor-pointer"
         >
-          <SlidersHorizontal className="w-3.5 h-3.5 text-emerald-700" />
-          <span>Buka Simulasi Interaktif →</span>
+          Buka Simulasi Interaktif →
         </button>
       </div>
 
       <div className="text-center max-w-xl mx-auto mb-8">
-        <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+        <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
           5 Solusi Rekayasa Unggulan
         </h3>
         <p className="text-xs sm:text-sm text-slate-600 font-hand mt-1">
@@ -86,7 +85,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
                 </div>
 
                 <div>
-                  <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white font-sans">
+                  <h3 className="text-3xl sm:text-4xl font-bold tracking-tight text-white font-sans">
                     {currentProject.title}
                   </h3>
                   <p className="text-xs sm:text-sm font-mono text-amber-300 mt-1">
@@ -177,8 +176,8 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
                   {/* Header Bar */}
                   <div className="flex items-center justify-between pb-2 mb-3 border-b border-slate-800">
                     <div>
-                      <span className="text-[10px] font-mono text-slate-400 font-bold block">
-                        LIVE PREVIEW MOCK
+                      <span className="text-[10px] font-mono text-slate-400 font-semibold block">
+                        Pratinjau Modul
                       </span>
                       <p className="text-xs font-mono font-bold text-white">
                         {currentProject.mockDisplay?.header || currentProject.title}
@@ -234,7 +233,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
           <div
             key={project.id}
             onClick={() => setActiveProjectId(project.id)}
-            className="p-4 bg-white/90 rounded-xl border border-slate-300 shadow-xs hover:shadow-md hover:border-slate-800 transition cursor-pointer relative"
+            className="p-4 bg-white/90 rounded-lg border border-slate-300 shadow-xs hover:shadow-md hover:border-slate-800 transition cursor-pointer relative"
           >
             <span className="text-[10px] font-mono text-slate-500 font-bold block">
               {project.tabLabel}

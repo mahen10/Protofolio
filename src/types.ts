@@ -48,12 +48,11 @@ export interface Credential {
   signatory?: string;
   overview?: string;
   statusDokumen?: string;
+  pdfUrl?: string;
 }
 
 export interface TechItem {
   name: string;
-  level: 'Bisa Digunakan' | 'Mahir' | 'Menengah' | 'Familiar';
-  status: 'Aktif Digunakan' | 'Proyek & KP' | 'Riset Skripsi';
   description: string;
 }
 

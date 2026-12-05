@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ExternalLink, ArrowRight, FolderKanban } from 'lucide-react';
+import { ExternalLink, ArrowRight } from 'lucide-react';
 import { Project } from '../types';
 import { PROJECTS } from '../data/portfolioData';
 
@@ -41,13 +41,10 @@ export const CaseStudiesView: React.FC<CaseStudiesViewProps> = ({
 
       {/* Header */}
       <div className="text-center max-w-3xl mx-auto space-y-2">
-        <div className="flex justify-center">
-          <span className="px-3.5 py-1 bg-blue-100 text-blue-900 font-mono text-xs font-bold rounded-full border border-blue-300 inline-flex items-center gap-1.5">
-            <FolderKanban className="w-3.5 h-3.5" />
-            <span>Karya Rekayasa Perangkat Lunak</span>
-          </span>
-        </div>
-        <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-sans">
+        <span className="font-mono text-xs font-semibold text-blue-800 tracking-wide block">
+          Karya Rekayasa Perangkat Lunak
+        </span>
+        <h1 className="text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight font-sans">
           Solusi Teknologi yang Menjawab Masalah Nyata
         </h1>
         <p className="font-hand text-base sm:text-lg text-slate-600 leading-relaxed">
@@ -68,7 +65,7 @@ export const CaseStudiesView: React.FC<CaseStudiesViewProps> = ({
           <button
             key={tab.id}
             onClick={() => setFilter(tab.id as typeof filter)}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold tracking-wider uppercase transition cursor-pointer ${
+            className={`px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold tracking-wide transition cursor-pointer ${
               filter === tab.id
                 ? 'bg-slate-900 text-white shadow-xs'
                 : 'bg-white border border-slate-300 text-slate-700 hover:bg-slate-50'
@@ -99,7 +96,7 @@ export const CaseStudiesView: React.FC<CaseStudiesViewProps> = ({
                 </div>
 
                 <div>
-                  <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white font-sans">
+                  <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white font-sans">
                     {project.title}
                   </h2>
                   <p className="text-xs sm:text-sm font-mono text-amber-300 mt-0.5">
@@ -183,8 +180,8 @@ export const CaseStudiesView: React.FC<CaseStudiesViewProps> = ({
                   className="rounded-xl overflow-hidden border border-slate-700 p-4 bg-slate-900 shadow-xl relative cursor-pointer group"
                 >
                   <div className="pb-2 mb-2 border-b border-slate-800 flex justify-between items-center text-[10px] font-mono">
-                    <span className="text-slate-400 font-bold">MOCK PREVIEW</span>
-                    <span className="text-emerald-400 font-bold">● ONLINE</span>
+                    <span className="text-slate-400 font-semibold">Pratinjau Modul</span>
+                    <span className="text-emerald-400 font-semibold">Terimplementasi</span>
                   </div>
 
                   <div className="space-y-2">

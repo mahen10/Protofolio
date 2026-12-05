@@ -42,7 +42,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
             </div>
             <button
               onClick={onClose}
-              className="w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center font-mono text-sm transition cursor-pointer"
+              className="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center font-mono text-sm transition cursor-pointer"
               title="Tutup Modal"
             >
               ✕
@@ -53,11 +53,10 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           <div className="p-6 sm:p-8 overflow-y-auto space-y-6 font-sans">
             {/* Title & Tagline */}
             <div>
-              <div className="flex items-center gap-2 text-xs font-mono text-slate-500 mb-1">
-                <span className="w-2 h-2 rounded-full bg-emerald-500" />
+              <div className="text-xs font-mono text-slate-500 mb-1">
                 <span>{project.category} • {project.date}</span>
               </div>
-              <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+              <h2 className="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">
                 {project.title}
               </h2>
               <p className="text-sm sm:text-base text-slate-700 font-mono mt-1 text-amber-800 font-bold">
@@ -76,7 +75,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
                     key={i}
                     className="p-3 bg-white rounded-xl border border-slate-300 shadow-xs flex flex-col justify-center items-center text-center"
                   >
-                    <span className="text-xl sm:text-2xl font-extrabold text-slate-900 font-mono">
+                    <span className="text-xl sm:text-2xl font-bold text-slate-900 font-mono">
                       {stat.value}
                     </span>
                     <span className="text-[10px] font-mono text-slate-500 uppercase mt-0.5">
@@ -91,7 +90,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
             {project.mockDisplay && (
               <div className="p-5 bg-slate-900 text-white rounded-xl border border-slate-800 space-y-3 font-mono text-xs">
                 <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-                  <span className="text-slate-400 font-bold">LIVE TELEMETRY / PREVIEW HUD</span>
+                  <span className="text-slate-400 font-semibold">Ringkasan Metrik Sistem</span>
                   <span className="text-emerald-400 font-bold">{project.mockDisplay.statusBadge}</span>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -109,9 +108,8 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
             {/* Deep-dive sections: Challenge & Solution */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               <div className="p-4 bg-rose-50/70 rounded-xl border border-rose-200">
-                <h3 className="font-mono text-xs font-bold text-rose-800 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full bg-rose-600" />
-                  <span>Permasalahan Operasional (Challenge)</span>
+                <h3 className="font-mono text-xs font-bold text-rose-800 tracking-wide mb-1.5">
+                  Permasalahan Operasional (Challenge)
                 </h3>
                 <p className="text-xs text-slate-700 leading-relaxed">
                   {project.challenge}
@@ -119,9 +117,8 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
               </div>
 
               <div className="p-4 bg-emerald-50/70 rounded-xl border border-emerald-200">
-                <h3 className="font-mono text-xs font-bold text-emerald-800 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full bg-emerald-600" />
-                  <span>Solusi &amp; Arsitektur Rekayasa</span>
+                <h3 className="font-mono text-xs font-bold text-emerald-800 tracking-wide mb-1.5">
+                  Solusi &amp; Arsitektur Rekayasa
                 </h3>
                 <p className="text-xs text-slate-700 leading-relaxed">
                   {project.solution}
@@ -167,7 +164,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
                     href={project.liveUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="px-3 py-1.5 bg-purple-700 hover:bg-purple-800 text-white rounded text-xs font-mono font-bold transition"
+                    className="px-3.5 py-1.5 bg-blue-700 hover:bg-blue-800 text-white rounded-lg text-xs font-mono font-semibold transition"
                   >
                     Buka Live App ↗
                   </a>

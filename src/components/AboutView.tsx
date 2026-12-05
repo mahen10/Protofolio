@@ -1,13 +1,5 @@
 import React from 'react';
-import {
-  Code,
-  Database,
-  Smartphone,
-  MapPin,
-  Cpu,
-  Mail,
-  Compass,
-} from 'lucide-react';
+import { Mail } from 'lucide-react';
 import { ALDI_INFO, TECH_CATEGORIES } from '../data/portfolioData';
 import {
   CoastalWaveOrnament,
@@ -25,13 +17,6 @@ export const AboutView: React.FC<AboutViewProps> = ({
   onOpenContact,
   onOpenCV,
 }) => {
-  const getCategoryIcon = (title: string) => {
-    if (title.includes('Frontend')) return <Code className="w-5 h-5 text-blue-600" />;
-    if (title.includes('Backend')) return <Database className="w-5 h-5 text-amber-600" />;
-    if (title.includes('Mobile')) return <Smartphone className="w-5 h-5 text-purple-600" />;
-    if (title.includes('Geospatial')) return <MapPin className="w-5 h-5 text-emerald-600" />;
-    return <Cpu className="w-5 h-5 text-rose-600" />;
-  };
 
   return (
     <div className="py-8 space-y-12">
@@ -49,16 +34,12 @@ export const AboutView: React.FC<AboutViewProps> = ({
       </div>
 
       {/* Header */}
-      <div className="text-center max-w-3xl mx-auto space-y-3">
-        <span className="px-3.5 py-1 bg-amber-200 text-amber-950 font-hand text-sm font-bold rounded shadow-xs inline-flex items-center gap-1.5 transform -rotate-2">
-          <CoastalWaveOrnament size={16} color="#78350f" />
-          <span>Dari Pesisir Selat Melaka</span>
-        </span>
-        <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-sans">
+      <div className="max-w-3xl mx-auto space-y-2 text-center">
+        <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight font-sans">
           Mengenal Lebih Dekat M. Aldi Mahendra
         </h1>
         <p className="font-hand text-lg sm:text-xl text-slate-600 leading-relaxed">
-          Inspirasi geografis Bantan Tengah, dedikasi riset akademis Polbeng, dan komitmen menghadirkan solusi perangkat lunak yang tangguh.
+          Latar belakang Bantan Tengah, dedikasi riset akademis Polbeng, dan komitmen membangun perangkat lunak yang tepat guna.
         </p>
       </div>
 
@@ -99,9 +80,8 @@ export const AboutView: React.FC<AboutViewProps> = ({
               </div>
 
               <div className="p-3 bg-blue-50/80 rounded-lg border border-blue-200 text-xs">
-                <span className="font-bold text-blue-950 font-mono flex items-center gap-1.5">
-                  <Compass className="w-4 h-4 text-blue-700" />
-                  <span>Spasial Wilayah &amp; Tata Ruang</span>
+                <span className="font-bold text-blue-950 font-mono">
+                  Spasial Wilayah &amp; Tata Ruang
                 </span>
                 <p className="text-slate-700 mt-1">
                   Dinamika wilayah pulau pesisir menuntut keterbukaan informasi geografis terintegrasi, yang menjadi landasan pengembangan platform <b>Geoportal</b> berbasis WebGIS di Diskominfo Provinsi Riau.
@@ -125,7 +105,7 @@ export const AboutView: React.FC<AboutViewProps> = ({
                   FAKTA KUNCI • D4 RPL POLBENG
                 </span>
                 <h3 className="text-base sm:text-lg font-bold font-sans">M. Aldi Mahendra</h3>
-                <span className="text-[10px] font-mono text-amber-300">IPK 3.71 (Cum Laude)</span>
+                <span className="text-[10px] font-mono text-amber-300">IPK 3.71 (Cumlaude)</span>
               </div>
             </div>
 
@@ -136,7 +116,7 @@ export const AboutView: React.FC<AboutViewProps> = ({
               </div>
               <div className="flex justify-between border-b border-slate-800/80 pb-1.5">
                 <span className="text-slate-400">Predikat Kelulusan:</span>
-                <span className="font-bold text-amber-300">Pujian (Cum Laude)</span>
+                <span className="font-bold text-amber-300">Pujian (Cumlaude)</span>
               </div>
               <div className="flex justify-between border-b border-slate-800/80 pb-1.5">
                 <span className="text-slate-400">Domisili Asal:</span>
@@ -183,28 +163,24 @@ export const AboutView: React.FC<AboutViewProps> = ({
               key={idx}
               className="p-5 bg-white rounded-xl border border-slate-300 shadow-xs space-y-3"
             >
-              <div className="flex items-center gap-2.5 border-b border-slate-200 pb-2">
-                {getCategoryIcon(cat.title)}
-                <h3 className="font-bold text-sm text-slate-900 font-sans uppercase">
+              <div className="border-b border-slate-200 pb-2">
+                <h3 className="font-semibold text-sm text-slate-900 font-sans">
                   {cat.title}
                 </h3>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                 {cat.items.map((item, i) => (
                   <div
                     key={i}
-                    className="p-3 bg-slate-50 hover:bg-slate-100/80 rounded-lg border border-slate-200 transition space-y-1"
+                    className="p-4 bg-slate-50 hover:bg-slate-100/80 rounded-lg border border-slate-200 transition space-y-1.5"
                   >
                     <div className="flex items-center justify-between">
                       <span className="font-bold text-xs text-slate-900 font-mono">
                         {item.name}
                       </span>
-                      <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold">
-                        {item.level}
-                      </span>
                     </div>
-                    <p className="text-[11px] text-slate-600 leading-tight">
+                    <p className="text-[11px] text-slate-600 leading-relaxed">
                       {item.description}
                     </p>
                   </div>
