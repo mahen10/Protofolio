@@ -543,4 +543,3 @@ export const STICKER_LIBRARY = [
   { id: 'crest-polbeng', label: 'Polbeng Academic', color: '#1d4ed8' },
   { id: 'wave-selat', label: 'Ombak Selat Melaka', color: '#0284c7' },
 ];
-
