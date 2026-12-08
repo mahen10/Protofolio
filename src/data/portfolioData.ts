@@ -142,7 +142,7 @@ export const PROJECTS: Project[] = [
     previewImage: ALDI_PHOTO,
     previewAlt: 'Mockup UnQueue Restaurant SaaS',
     previewBadgeText: 'SaaS Antrean Resto · QR Order',
-    techStack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'WebSockets', 'Node.js'],
+    techStack: ['Larave','PHP','Tailwind CSS', 'WebSockets', 'Java Script'],
     stats: [
       { label: 'Waktu Tunggu', value: '-40% Efisiensi' },
       { label: 'Sinkronisasi KDS', value: '< 100ms Latensi' },
