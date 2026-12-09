@@ -137,7 +137,7 @@ export const PROJECTS: Project[] = [
     date: '2025',
     tagline: 'Solusi Software-as-a-Service untuk restoran dan kafe yang menggabungkan self-ordering via QR Code di meja, estimasi waktu tunggu cerdas, dan Kitchen Display System (KDS) real-time.',
     category: 'Web SaaS & FoodTech',
-    platform: 'Larave','PHP','Tailwind CSS', 'WebSockets', 'JavaScript',
+    platform: 'Laravel · PHP · Tailwind CSS · WebSockets · JavaScript',
     theme: 'yellow',
     previewImage: ALDI_PHOTO,
     previewAlt: 'Mockup UnQueue Restaurant SaaS',
